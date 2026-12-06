@@ -21,7 +21,7 @@ A hands-on collection of enterprise networking labs designed, configured, and ve
 | 06 | [VLANs, Trunking & Router-on-a-Stick](./06-VLANs-Trunking-and-ROAS/) | VLAN creation, access ports, 802.1Q trunking, router subinterfaces, Inter-VLAN routing (ROAS) |
 | 07 | [Layer 3 Switching](./07-Layer-3-Switch-Inter-VLAN-Routing/) | Multilayer switches, `ip routing`, Switched Virtual Interfaces (SVIs), routed switchports |
 | 08 | [STP & RSTP](./08-STP-and-RSTP) | PVST+ root bridge election, load balancing, PortFast, BPDU Guard, Rapid PVST+ (`rapid-pvst`) |
-
+| 09 | [EtherChannel](./09-EtherChannel) | LACP, PAgP, static Layer 2 & Layer 3 Port-Channels, trunking, load balancing |
 ## Tools & Environment
 * **Network Simulation:** Cisco Packet Tracer 
 * **Version Control:** Git & GitHub (Windows PowerShell / VS Code)
