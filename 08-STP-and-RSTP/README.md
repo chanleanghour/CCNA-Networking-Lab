@@ -18,6 +18,7 @@ Analyze and optimize Layer 2 loop prevention using Cisco Per-VLAN Spanning Tree 
 ! SW1 Configuration
 en
 conf t
+span mo rapid-pvst
 span vlan 1 root primary
 span vlan 2 root secondary
 do wr
@@ -25,6 +26,7 @@ do wr
 ! SW2 Configuration
 en
 conf t
+span mo rapid-pvst
 span vlan 2 root primary
 span vlan 1 root secondary
 do wr
@@ -32,6 +34,7 @@ do wr
 ! SW3 Configuration
 en
 conf t
+span mo rapid-pvst
 int f0/3
 span portfast
 span bpduguard enable
@@ -40,6 +43,7 @@ do wr
 ! SW4 Configuration
 en
 conf t
+span mo rapid-pvst
 int f0/2
 span vlan 1 cost 100
 int f0/3
@@ -59,5 +63,15 @@ Verified per-VLAN Root Bridge election and load balancing on `SW1` and `SW2` wit
 
 ![SW4 Path Cost Verification](./SW4.png)
 
+### Rapid PVST+ (RSTP) Verification
+![SW1 RSTP Verification](./SW1(rstp).png)
+
+![SW2 RSTP Verification](./SW2(rstp).png)
+
+![SW3 RSTP Verification](./SW3(rstp).png)
+
+![SW4 RSTP Verification](./SW4(rstp).png)
+
 ## Lab File
 * [Download Packet Tracer File (`STP-lab.pkt`)](./STP-lab.pkt)
+
