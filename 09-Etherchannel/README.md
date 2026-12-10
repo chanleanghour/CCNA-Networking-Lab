@@ -76,9 +76,11 @@ do wr
 ```
 
 ## Verification
-Verified Layer 2 (`SU` / `P`) and Layer 3 (`RU` / `P`) bundle states with `show etherchannel summary`, confirmed `Po1` replaced individual physical ports as a single forwarding STP Root Port on `ASW1` with `show spanning-tree`, verified `src-dst-ip` load balancing with `show etherchannel load-balance`, confirmed static routing between `172.16.1.0/24` and `172.16.2.0/24` on `DSW1` and `DSW2` with `show ip route`, and validated end-to-end reachability from `PC1` to `Server1` (`172.16.2.1`).
+Verified Layer 2 (`SU` / `P`) and Layer 3 (`RU` / `P`) bundle states with `show etherchannel summary`, confirmed `Po1` replaced individual physical ports as a single forwarding STP Root Port on `ASW1`and `ASW2` with `show spanning-tree`, verified `src-dst-ip` load balancing with `show etherchannel load-balance`, confirmed static routing between `172.16.1.0/24` and `172.16.2.0/24` on `DSW1` and `DSW2` with `show ip route`, and validated end-to-end reachability from `PC1` to `Server1` (`172.16.2.1`).
 
 ![ASW1 EtherChannel, STP, and Load-Balance Verification](./ASW1.png)
+
+![ASW2 EtherChannel, STP, and Load-Balance Verification](./ASW2.png)
 
 ![DSW1 EtherChannel, Routing, and Load-Balance Verification](./DSW1.png)
 
