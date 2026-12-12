@@ -22,6 +22,8 @@ A hands-on collection of enterprise networking labs designed, configured, and ve
 | 07 | [Layer 3 Switching](./07-Layer-3-Switch-Inter-VLAN-Routing/) | Multilayer switches, `ip routing`, Switched Virtual Interfaces (SVIs), routed switchports |
 | 08 | [STP & RSTP](./08-STP-and-RSTP) | PVST+ root bridge election, load balancing, PortFast, BPDU Guard, Rapid PVST+ (`rapid-pvst`) |
 | 09 | [EtherChannel](./09-EtherChannel) | LACP, PAgP, static Layer 2 & Layer 3 Port-Channels, trunking, load balancing |
+| 10 | [Floating Static Routes](./10-Floating-Static-Routes) | Primary & backup static routing, Administrative Distance (AD) tuning, link-failover testing & verification |
+
 ## Tools & Environment
 * **Network Simulation:** Cisco Packet Tracer 
 * **Version Control:** Git & GitHub (Windows PowerShell / VS Code)
