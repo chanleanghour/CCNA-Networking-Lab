@@ -24,6 +24,7 @@ A hands-on collection of enterprise networking labs designed, configured, and ve
 | 09 | [EtherChannel](./09-EtherChannel) | LACP, PAgP, static Layer 2 & Layer 3 Port-Channels, trunking, load balancing |
 | 10 | [Floating Static Routes](./10-Floating-Static-Routes) | Primary & backup static routing, Administrative Distance (AD) tuning, link-failover testing & verification |
 | 11 | [OSPF Configuration & Default Route](./11-OSPF-Network-and-Default-Route) | Single-area OSPFv2 (`network` statements, wildcard masks), passive interfaces, default route propagation (`default-information originate`) |
+| 12 | [OSPF Interface Config & Cost Tuning](./12-OSPF-Interface-Config-and-Cost) | Interface-level OSPFv2, reference bandwidth and cost tuning, and neighbor verification |
 
 ## Tools & Environment
 * **Network Simulation:** Cisco Packet Tracer 
