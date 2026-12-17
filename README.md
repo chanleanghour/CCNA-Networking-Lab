@@ -25,6 +25,7 @@ A hands-on collection of enterprise networking labs designed, configured, and ve
 | 10 | [Floating Static Routes](./10-Floating-Static-Routes) | Primary & backup static routing, Administrative Distance (AD) tuning, link-failover testing & verification |
 | 11 | [OSPF Configuration & Default Route](./11-OSPF-Network-and-Default-Route) | Single-area OSPFv2 (`network` statements, wildcard masks), passive interfaces, default route propagation (`default-information originate`) |
 | 12 | [OSPF Interface Config & Cost Tuning](./12-OSPF-Interface-Config-and-Cost) | Interface-level OSPFv2, reference bandwidth and cost tuning, and neighbor verification |
+| 13 | [OSPF Network Types & Troubleshooting](./13-OSPF-Network-Types-and-Troubleshooting) | Broadcast vs. Point-to-Point network types, DR/BDR election, and Hello/Dead timer mismatch troubleshooting |
 
 ## Tools & Environment
 * **Network Simulation:** Cisco Packet Tracer 
