@@ -26,6 +26,7 @@ A hands-on collection of enterprise networking labs designed, configured, and ve
 | 11 | [OSPF Configuration & Default Route](./11-OSPF-Network-and-Default-Route) | Single-area OSPFv2 (`network` statements, wildcard masks), passive interfaces, default route propagation (`default-information originate`) |
 | 12 | [OSPF Interface Config & Cost Tuning](./12-OSPF-Interface-Config-and-Cost) | Interface-level OSPFv2, reference bandwidth and cost tuning, and neighbor verification |
 | 13 | [OSPF Network Types & Troubleshooting](./13-OSPF-Network-Types-and-Troubleshooting) | Broadcast vs. Point-to-Point network types, DR/BDR election, and Hello/Dead timer mismatch troubleshooting |
+| 14 | [HSRP Configuration & Failover](./14-HSRP-Configuration-and-Failover) | HSRPv2 virtual gateway, priority/preemption, version mismatch troubleshooting, and failover testing |
 
 ## Tools & Environment
 * **Network Simulation:** Cisco Packet Tracer 
